@@ -1,0 +1,53 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+
+# Build, package, and test output
+build/
+dist/
+site/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials/
+secrets/
+
+# Collected data and generated/downloaded machine-learning assets
+/dataset/
+/cnn_gesture_racing/dataset/
+*.h5
+*.keras
+*.task
+/class_indices.json
+/cnn_gesture_racing/class_indices.json
+
+# Generated reports and local experiments
+/report_assets/
+/GestureDrive_2D_Project_Report.*
+/GestureDrive_2D_CNN_ppt.*
+/create_report_docx.py
+/copy_of_untitled27.py
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
